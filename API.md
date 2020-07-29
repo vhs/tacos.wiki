@@ -1,6 +1,6 @@
 A brief overview of the API.
 
-## Devices
+## State Interface
 
 ### Requests
 
@@ -15,7 +15,7 @@ Once armed, the `powered` value will return to its default zero value within a c
 * The TACOS server is expected to be protected by HTTPS and therefor assumed to be trusted.
 * The `powered` value cannot and should not be used to determine the current state. The `powered` value should only be used to determine the power state for a device when a user primes the device on use.
 
-## Terminals (Authentication and Arming devices)
+## Authentication Interface
 
 ### Requests
 
