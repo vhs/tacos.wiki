@@ -1,6 +1,4 @@
-# Communications and Protocols
-
-A brief overview of the protocols and communications used.
+A brief overview of the API.
 
 ## Devices
 
